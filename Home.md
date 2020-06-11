@@ -1,1 +1,3 @@
-1. Counting the frequency of words in the given input with MapReduce algorithm![](C:\Users\anmisha\Downloads)
+1. Counting the frequency of words in the given input with MapReduce algorithm
+![](https://github.com/anmisha25/bdp-icp2/blob/master/wordcountip.jpeg)
+
